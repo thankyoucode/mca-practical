@@ -9,6 +9,7 @@ I going to enjoy most of programming languages and some of technology in mca as 
 - [SQL](#sql)
 - [Web Technology](#web-technology)
 - [Computer Organization](#computer-organization)
+- [MCA SEM-3 Assignments](#mca-sem-3-assignments)
 
 ---
 
@@ -165,12 +166,46 @@ I going to enjoy most of programming languages and some of technology in mca as 
 
 - [Practical-1-12.md](ComputerOrganization/Practical-1-12.md)
 
+---
+
+## MCA SEM-3 Assignments
+
+- [Assignments.md](MCA-SEM-3/Assignments.md)
+
+### Containerization
+
+- [cont-assignment1-mca-sem3.md](MCA-SEM-3/Containerization/cont-assignment1-mca-sem3.md)
+- [cont-assignment2-mca-sem3.md](MCA-SEM-3/Containerization/cont-assignment2-mca-sem3.md)
+
+### DAA
+
+- [daa-assignment1-mca-sem3.md](MCA-SEM-3/DAA/daa-assignment1-mca-sem3.md)
+- [daa-assignment2-mca-sem3.md](MCA-SEM-3/DAA/daa-assignment2-mca-sem3.md)
+- [daa-assignment3-mca-sem3.md](MCA-SEM-3/DAA/daa-assignment3-mca-sem3.md)
+
+### MAD
+
+- [mad-assignment1-mca-sem3.md](MCA-SEM-3/MAD/mad-assignment1-mca-sem3.md)
+
+### ML
+
+- [ml-assignment1-mca-sem3.md](MCA-SEM-3/ML/ml-assignment1-mca-sem3.md)
+- [ml-assignment2-mca-sem3.md](MCA-SEM-3/ML/ml-assignment2-mca-sem3.md)
+- [ml-assignment3-mca-sem3.md](MCA-SEM-3/ML/ml-assignment3-mca-sem3.md)
+- [ml-assignment4-mca-sem3.md](MCA-SEM-3/ML/ml-assignment4-mca-sem3.md)
+- [ml-assignment5-mca-sem3.md](MCA-SEM-3/ML/ml-assignment5-mca-sem3.md)
+
+### SE
+
+- [se-assignment1-mca-sem3.md](MCA-SEM-3/SE/se-assignment1-mca-sem3.md)
+
 ## Contributing
 
 If you would like to contribute to this repository, feel free to open an issue or submit a pull request.
 
 ## Updates
 
+`December 14, 2026` - MCA SEM-3 assignments added (Containerization, DAA, MAD, ML, SE).
 `January 27, 2026` - RDBMS, WebTechnology, ComputerOrganization added, here MCA-SEM-1 complete.
 `January 05, 2026` - JAVA programs added.
 `December 04, 2025` - C 1 to 47 programs added.
